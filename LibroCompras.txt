@@ -1,0 +1,3 @@
+Producto: Paracetamol | Cantidad: 5 | Precio unitario: $1500 | Total: $7500
+Producto: Paracetamol | Cantidad: 1 | Precio unitario: $1500 | Total: $1500
+Producto: Ibuprofeno | Cantidad: 10 | Precio unitario: $1800 | Total: $18000
